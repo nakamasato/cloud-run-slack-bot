@@ -16,7 +16,7 @@ require (
 	go.opentelemetry.io/otel/trace v1.48.0
 	go.uber.org/zap v1.28.0
 	google.golang.org/api v0.317.0
-	google.golang.org/genai v1.81.0
+	google.golang.org/genai v1.82.0
 	google.golang.org/protobuf v1.36.12
 )
 
